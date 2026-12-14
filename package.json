@@ -36,7 +36,7 @@
 	},
 	"devDependencies": {
 		"@biomejs/biome": "^2.5.8",
-		"@playwright/test": "^1.65.2",
+		"@playwright/test": "^1.66.0",
 		"@types/lodash": "^4.17.28",
 		"@types/node": "^26.6.12",
 		"@types/randomcolor": "^0.5.9",
